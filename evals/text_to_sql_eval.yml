@@ -1,0 +1,88 @@
+test_cases:
+  - id: revenue_by_category
+    question: Which product categories made the most money?
+    expected_sql: |
+      SELECT
+          category,
+          ROUND(SUM(total_revenue), 2) AS total_revenue
+      FROM main_analytics.fct_revenue_daily
+      GROUP BY category
+      ORDER BY total_revenue DESC
+      LIMIT 10;
+
+  - id: revenue_by_country
+    question: Show revenue by country.
+    expected_sql: |
+      SELECT
+          country,
+          ROUND(SUM(total_revenue), 2) AS total_revenue
+      FROM main_analytics.fct_revenue_daily
+      GROUP BY country
+      ORDER BY total_revenue DESC
+      LIMIT 10;
+
+  - id: sales_trend
+    question: Show sales trends over time.
+    expected_sql: |
+      SELECT
+          order_date,
+          ROUND(SUM(total_revenue), 2) AS total_revenue
+      FROM main_analytics.fct_revenue_daily
+      GROUP BY order_date
+      ORDER BY order_date;
+
+  - id: best_conversion_campaigns
+    question: Which campaigns have the best conversion rate?
+    expected_sql: |
+      SELECT
+          campaign,
+          ROUND(AVG(conversion_rate), 4) AS avg_conversion_rate
+      FROM main_analytics.fct_product_funnel_daily
+      GROUP BY campaign
+      ORDER BY avg_conversion_rate DESC
+      LIMIT 10;
+
+  - id: cart_abandonment_by_device
+    question: Which devices have the highest cart abandonment?
+    expected_sql: |
+      SELECT
+          device,
+          ROUND(AVG(cart_abandonment_rate), 4) AS avg_cart_abandonment_rate
+      FROM main_analytics.fct_product_funnel_daily
+      GROUP BY device
+      ORDER BY avg_cart_abandonment_rate DESC
+      LIMIT 10;
+
+  - id: negative_reviews_by_category
+    question: Where are customers complaining the most?
+    expected_sql: |
+      SELECT
+          category,
+          ROUND(AVG(negative_review_rate), 4) AS avg_negative_review_rate,
+          SUM(total_reviews) AS total_reviews
+      FROM main_analytics.fct_customer_feedback_daily
+      GROUP BY category
+      ORDER BY avg_negative_review_rate DESC
+      LIMIT 10;
+
+  - id: delivery_issues_by_category
+    question: Which categories have the most delivery issues?
+    expected_sql: |
+      SELECT
+          category,
+          SUM(delivery_issue_count) AS delivery_issue_count
+      FROM main_analytics.fct_customer_feedback_daily
+      GROUP BY category
+      ORDER BY delivery_issue_count DESC
+      LIMIT 10;
+
+  - id: quality_issues_by_brand
+    question: Which brands have the most product quality issues?
+    expected_sql: |
+      SELECT
+          brand,
+          SUM(product_quality_issue_count) AS product_quality_issue_count
+      FROM main_analytics.fct_customer_feedback_daily
+      GROUP BY brand
+      ORDER BY product_quality_issue_count DESC
+      LIMIT 10;

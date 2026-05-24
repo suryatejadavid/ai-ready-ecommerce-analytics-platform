@@ -1,0 +1,11 @@
+duckdb
+pandas
+faker
+dbt-duckdb
+sqlglot
+streamlit
+pyyaml
+requests
+pytest
+python-dotenv
+openai

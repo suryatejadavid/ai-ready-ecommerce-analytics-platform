@@ -1,0 +1,16 @@
+name: ai_ready_ecommerce_platform
+version: "1.0"
+config-version: 2
+
+profile: ai_ready_ecommerce_platform
+
+model-paths: ["models"]
+
+models:
+  ai_ready_ecommerce_platform:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: analytics
+      +materialized: table

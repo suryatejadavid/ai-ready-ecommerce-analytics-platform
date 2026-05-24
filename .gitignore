@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Mac
+.DS_Store
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Local warehouse / generated database
+data/warehouse/
+*.duckdb
+*.duckdb.wal
+
+# Evaluation outputs
+evals/eval_results.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/

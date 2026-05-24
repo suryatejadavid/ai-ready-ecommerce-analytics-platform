@@ -1,0 +1,255 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: Cleaned user data from the raw users source.
+    columns:
+      - name: user_id
+        description: Unique user identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: email
+        description: User email address.
+        tests:
+          - not_null
+
+      - name: acquisition_channel
+        description: Channel through which the user was acquired.
+        tests:
+          - accepted_values:
+              values: ['organic', 'paid_search', 'email', 'social', 'referral']
+
+  - name: stg_products
+    description: Cleaned product catalog data.
+    columns:
+      - name: product_id
+        description: Unique product identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: category
+        description: Product category.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['electronics', 'fashion', 'home', 'beauty', 'sports']
+
+      - name: price
+        description: Product listed price.
+        tests:
+          - not_null
+
+  - name: stg_orders
+    description: Cleaned order-level data.
+    columns:
+      - name: order_id
+        description: Unique order identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        description: User who placed the order.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_users')
+              field: user_id
+
+      - name: product_id
+        description: Product purchased in the order.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
+
+      - name: order_amount
+        description: Total amount for the order.
+        tests:
+          - not_null
+
+  - name: stg_events
+    description: Cleaned clickstream event data.
+    columns:
+      - name: event_id
+        description: Unique event identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        description: User associated with the event.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_users')
+              field: user_id
+
+      - name: product_id
+        description: Product associated with the event.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
+
+      - name: event_type
+        description: Type of user action.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['product_view', 'add_to_cart', 'checkout_start', 'purchase']
+
+      - name: device
+        description: Device used by the user.
+        tests:
+          - accepted_values:
+              values: ['mobile', 'desktop', 'tablet']
+
+  - name: stg_customer_reviews
+    description: Cleaned customer review text with derived sentiment and issue flags.
+    columns:
+      - name: review_id
+        description: Unique review identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_users')
+              field: user_id
+
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
+
+      - name: rating
+        description: Review rating from 1 to 5.
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4, 5]
+
+      - name: sentiment_label
+        description: Derived sentiment label from rating.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['positive', 'neutral', 'negative']
+
+  - name: dim_users
+    description: User dimension table.
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_products
+    description: Product dimension table.
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+
+      - name: category
+        tests:
+          - not_null
+
+  - name: fct_orders
+    description: Order fact table enriched with user and product attributes.
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        tests:
+          - not_null
+
+      - name: product_id
+        tests:
+          - not_null
+
+      - name: order_amount
+        tests:
+          - not_null
+
+  - name: fct_revenue_daily
+    description: Daily revenue metrics by date, category, country, and acquisition channel.
+    columns:
+      - name: order_date
+        tests:
+          - not_null
+
+      - name: category
+        tests:
+          - not_null
+
+      - name: total_orders
+        tests:
+          - not_null
+
+      - name: total_revenue
+        tests:
+          - not_null
+
+  - name: fct_product_funnel_daily
+    description: Daily product funnel metrics by date, category, campaign, device, and experiment.
+    columns:
+      - name: event_date
+        tests:
+          - not_null
+
+      - name: category
+        tests:
+          - not_null
+
+      - name: campaign
+        tests:
+          - not_null
+
+      - name: conversion_rate
+        tests:
+          - not_null
+
+      - name: cart_abandonment_rate
+        tests:
+          - not_null
+
+  - name: fct_customer_feedback_daily
+    description: Daily customer feedback metrics by category, brand, and sentiment.
+    columns:
+      - name: review_date
+        tests:
+          - not_null
+
+      - name: category
+        tests:
+          - not_null
+
+      - name: sentiment_label
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['positive', 'neutral', 'negative']
+
+      - name: avg_rating
+        tests:
+          - not_null
+
+      - name: negative_review_rate
+        tests:
+          - not_null

@@ -1,0 +1,83 @@
+tables:
+  main_analytics.fct_revenue_daily:
+    description: Daily revenue metrics by order date, product category, country, and user acquisition channel.
+    grain: One row per order_date, category, country, and acquisition_channel.
+    use_for:
+      - revenue analysis
+      - sales analysis
+      - money made
+      - order trends
+      - average order value
+      - revenue by country
+      - revenue by acquisition channel
+      - top product categories by revenue
+    columns:
+      order_date: Date when the order was placed.
+      category: Product category.
+      country: User country.
+      acquisition_channel: User acquisition channel.
+      total_orders: Number of unique orders.
+      purchasing_users: Number of unique users who purchased.
+      total_units_sold: Total quantity of products sold.
+      total_revenue: Total revenue from orders.
+      avg_order_value: Average revenue per order.
+      revenue_per_purchasing_user: Revenue divided by purchasing users.
+
+  main_analytics.fct_product_funnel_daily:
+    description: Daily product funnel metrics from clickstream events by category, campaign, device, and experiment.
+    grain: One row per event_date, category, campaign, device, and experiment_id.
+    use_for:
+      - product views
+      - add to cart behavior
+      - checkout starts
+      - purchases from events
+      - conversion rate
+      - cart abandonment rate
+      - campaign performance
+      - device performance
+      - experiment performance
+    columns:
+      event_date: Date when the event occurred.
+      category: Product category.
+      campaign: Marketing campaign.
+      device: User device.
+      experiment_id: Experiment or A/B test identifier.
+      total_events: Total clickstream events.
+      unique_users: Unique users in the segment.
+      unique_sessions: Unique sessions in the segment.
+      product_views: Number of product view events.
+      add_to_carts: Number of add to cart events.
+      checkout_starts: Number of checkout start events.
+      purchases: Number of purchase events.
+      view_to_cart_rate: Add-to-cart events divided by product views.
+      conversion_rate: Purchase events divided by product views.
+      cart_abandonment_rate: Percentage of add-to-cart users who did not purchase.
+
+  main_analytics.fct_customer_feedback_daily:
+    description: Daily customer feedback metrics from review text by product category, brand, and sentiment.
+    grain: One row per review_date, category, brand, and sentiment_label.
+    use_for:
+      - customer review analysis
+      - ratings
+      - complaints
+      - customer feedback
+      - sentiment analysis
+      - negative review trends
+      - delivery issues
+      - product quality issues
+      - support issues
+      - brand feedback
+    columns:
+      review_date: Date when the review was submitted.
+      category: Product category.
+      brand: Product brand.
+      sentiment_label: Derived sentiment label, such as positive, neutral, or negative.
+      total_reviews: Number of reviews.
+      avg_rating: Average review rating.
+      positive_reviews: Count of positive reviews.
+      neutral_reviews: Count of neutral reviews.
+      negative_reviews: Count of negative reviews.
+      delivery_issue_count: Number of reviews mentioning delivery issues.
+      product_quality_issue_count: Number of reviews mentioning product quality issues.
+      support_issue_count: Number of reviews mentioning support issues.
+      negative_review_rate: Negative reviews divided by total reviews.

@@ -1,0 +1,501 @@
+product_id,product_name,category,brand,price
+1,home_trouble_1,home,Jones-Smith,359.24
+2,home_grow_2,home,Johnson-Harris,217.67
+3,beauty_property_3,beauty,Peters-White,427.28
+4,beauty_black_4,beauty,Turner-Rosales,133.48
+5,beauty_network_5,beauty,"Reyes, Willis and Carney",158.05
+6,sports_military_6,sports,Porter Ltd,413.91
+7,beauty_write_7,beauty,Henderson Ltd,296.4
+8,electronics_story_8,electronics,Ball-Carter,260.64
+9,home_job_9,home,Burgess and Sons,285.11
+10,sports_hit_10,sports,"Mercer, Padilla and Calhoun",308.43
+11,home_field_11,home,Herring Inc,345.36
+12,beauty_never_12,beauty,Trujillo and Sons,41.28
+13,home_second_13,home,"Morton, Rodriguez and Anderson",323.89
+14,home_think_14,home,Martinez PLC,137.96
+15,home_character_15,home,"Smith, Torres and Davis",102.3
+16,sports_huge_16,sports,"Smith, Davis and Sanchez",385.08
+17,electronics_everybody_17,electronics,Moore-Robbins,404.66
+18,sports_major_18,sports,Johnson-Martin,208.01
+19,home_market_19,home,Stone-Miller,343.57
+20,electronics_lose_20,electronics,Buchanan LLC,331.15
+21,home_media_21,home,Flores-Francis,137.12
+22,beauty_him_22,beauty,"Burton, Webb and Gray",208.25
+23,electronics_travel_23,electronics,"Mcmahon, Nguyen and Montgomery",295.68
+24,sports_much_24,sports,"Harmon, Reyes and Sandoval",409.85
+25,home_effect_25,home,"Garcia, Brown and Melton",366.01
+26,fashion_serious_26,fashion,Horne-Brewer,346.3
+27,beauty_continue_27,beauty,Bryant and Sons,454.2
+28,home_decide_28,home,Cobb-Chandler,258.58
+29,fashion_with_29,fashion,"Rios, Levy and Frye",421.91
+30,sports_with_30,sports,Nguyen and Sons,98.76
+31,electronics_clear_31,electronics,"Moses, Browning and Lewis",240.68
+32,home_its_32,home,Moses Ltd,365.34
+33,sports_late_33,sports,Sandoval-Richards,383.83
+34,fashion_push_34,fashion,Young-Pierce,473.99
+35,home_economic_35,home,Nguyen LLC,330.67
+36,fashion_scientist_36,fashion,Clarke PLC,184.09
+37,home_Democrat_37,home,Hawkins-Parker,216.03
+38,home_key_38,home,Burns Ltd,192.12
+39,sports_major_39,sports,"Manning, Snyder and Martin",154.09
+40,electronics_increase_40,electronics,Wright-Smith,240.56
+41,sports_go_41,sports,Grimes-Lane,294.35
+42,sports_stage_42,sports,Carr-Hardy,44.9
+43,fashion_couple_43,fashion,Munoz-Charles,255.23
+44,beauty_pass_44,beauty,Smith-Duncan,269.62
+45,beauty_less_45,beauty,Martin LLC,36.49
+46,fashion_employee_46,fashion,"Santana, Mcdonald and Rose",77.31
+47,fashion_modern_47,fashion,"Rodriguez, Henry and Woodard",177.91
+48,sports_general_48,sports,Riley PLC,447.49
+49,beauty_young_49,beauty,"Sanchez, Hernandez and Burnett",80.18
+50,fashion_soldier_50,fashion,Taylor LLC,391.68
+51,beauty_industry_51,beauty,"Gibbs, Roy and Kelley",172.99
+52,fashion_consumer_52,fashion,Ware LLC,163.57
+53,electronics_sort_53,electronics,"Burns, Cochran and Parks",12.31
+54,home_make_54,home,"Gordon, Boyer and Gonzales",112.6
+55,fashion_return_55,fashion,Steele Ltd,292.38
+56,fashion_sea_56,fashion,Contreras-Howard,249.89
+57,electronics_economic_57,electronics,"Nichols, Glass and Lindsey",73.41
+58,beauty_win_58,beauty,Harris LLC,320.41
+59,beauty_five_59,beauty,Nielsen Ltd,220.22
+60,beauty_beat_60,beauty,"Wyatt, Berry and Rodriguez",197.83
+61,electronics_audience_61,electronics,Conley-Martin,271.55
+62,home_develop_62,home,"Duncan, Mcfarland and Davis",475.53
+63,home_start_63,home,Day and Sons,380.86
+64,sports_start_64,sports,"Mcmahon, Curry and Beck",103.38
+65,electronics_best_65,electronics,Gonzalez-Ramirez,317.08
+66,fashion_trip_66,fashion,"Dixon, Brown and Morrow",120.87
+67,home_which_67,home,Ray Group,162.93
+68,electronics_beautiful_68,electronics,Mcdaniel Group,197.94
+69,sports_better_69,sports,"Ponce, Thomas and Williams",160.0
+70,electronics_city_70,electronics,"Hernandez, Clark and Wilson",413.68
+71,home_right_71,home,"Choi, Ortiz and Goodwin",474.75
+72,beauty_chair_72,beauty,Wilson Ltd,366.64
+73,sports_report_73,sports,Wilson Group,266.82
+74,beauty_interesting_74,beauty,Anderson and Sons,445.11
+75,fashion_analysis_75,fashion,Williamson Inc,177.94
+76,beauty_likely_76,beauty,Sharp Ltd,186.03
+77,fashion_situation_77,fashion,"Wolf, Randolph and Gonzalez",90.79
+78,beauty_prevent_78,beauty,"Blair, Johnson and Armstrong",19.37
+79,fashion_lawyer_79,fashion,Rogers-Herrera,366.31
+80,fashion_recent_80,fashion,Gibson Ltd,113.48
+81,electronics_talk_81,electronics,Frank-Garcia,298.95
+82,fashion_south_82,fashion,Thompson-Davis,70.35
+83,electronics_agency_83,electronics,"Vega, Garrett and Taylor",193.84
+84,home_green_84,home,Ray LLC,387.91
+85,sports_center_85,sports,Carlson Group,33.81
+86,electronics_career_86,electronics,Larsen PLC,334.37
+87,electronics_daughter_87,electronics,"Bradford, Vang and Bell",33.64
+88,electronics_husband_88,electronics,Cochran Ltd,214.22
+89,beauty_real_89,beauty,Trujillo and Sons,70.56
+90,home_senior_90,home,"Carroll, Reed and Maxwell",242.45
+91,fashion_past_91,fashion,Colon-Frank,110.69
+92,electronics_drop_92,electronics,Wilson-Hill,157.55
+93,electronics_language_93,electronics,Dunn-Fernandez,334.62
+94,home_impact_94,home,Farmer-Anderson,315.17
+95,fashion_throughout_95,fashion,Green Inc,215.22
+96,electronics_view_96,electronics,"Osborne, Johnson and Branch",260.68
+97,sports_wonder_97,sports,Henderson LLC,67.69
+98,electronics_positive_98,electronics,Mendoza PLC,394.53
+99,beauty_miss_99,beauty,Brown-George,107.34
+100,fashion_ask_100,fashion,Higgins-Maynard,391.2
+101,sports_lawyer_101,sports,Atkins-Johnson,486.83
+102,home_drive_102,home,Martinez LLC,354.68
+103,home_nice_103,home,"Landry, Rodriguez and Flores",88.58
+104,sports_treat_104,sports,Carey Ltd,253.21
+105,fashion_program_105,fashion,"Smith, Haynes and Delacruz",347.22
+106,beauty_alone_106,beauty,Brown Inc,172.0
+107,electronics_power_107,electronics,Velez-Sullivan,16.25
+108,electronics_model_108,electronics,"Rocha, Bowman and Richardson",454.37
+109,sports_walk_109,sports,Dean-Wood,337.82
+110,fashion_performance_110,fashion,"Osborne, Bailey and Mitchell",475.23
+111,sports_threat_111,sports,Bautista LLC,46.77
+112,electronics_media_112,electronics,Taylor LLC,453.34
+113,fashion_main_113,fashion,Smith-Williams,233.81
+114,home_artist_114,home,Robles PLC,139.42
+115,electronics_can_115,electronics,Clark Ltd,58.91
+116,fashion_structure_116,fashion,Spencer-Garcia,438.33
+117,home_inside_117,home,Hines-Davis,186.51
+118,home_color_118,home,Black-Stephens,218.74
+119,electronics_nation_119,electronics,Burnett Ltd,56.55
+120,electronics_hit_120,electronics,Rodriguez-Watkins,14.74
+121,fashion_trouble_121,fashion,"Rodriguez, Cooper and Brown",335.04
+122,fashion_become_122,fashion,Romero Group,171.04
+123,beauty_local_123,beauty,Wright Group,477.99
+124,home_seem_124,home,Cook Inc,440.45
+125,electronics_tax_125,electronics,Ward-Schmidt,192.58
+126,home_fact_126,home,Evans-Owen,99.61
+127,beauty_continue_127,beauty,Padilla Inc,206.12
+128,beauty_adult_128,beauty,"Graham, Bailey and Villarreal",143.2
+129,beauty_require_129,beauty,Griffin-Warner,348.05
+130,beauty_pick_130,beauty,Crawford-Harris,401.95
+131,fashion_option_131,fashion,Cook Ltd,65.4
+132,electronics_suggest_132,electronics,Lawson and Sons,490.97
+133,fashion_test_133,fashion,Weeks-Massey,60.82
+134,sports_visit_134,sports,Kim-Hernandez,246.51
+135,sports_head_135,sports,"Brown, Allen and Taylor",342.41
+136,fashion_too_136,fashion,Smith-Brown,309.55
+137,home_exactly_137,home,Perry-Garcia,309.57
+138,fashion_give_138,fashion,"Lawrence, Fischer and Pope",246.71
+139,beauty_apply_139,beauty,Chapman-Estrada,65.34
+140,beauty_capital_140,beauty,Johnson-Curry,225.94
+141,electronics_everybody_141,electronics,"Young, Tate and Arnold",138.19
+142,home_tend_142,home,"Hart, Graves and Zimmerman",16.06
+143,sports_same_143,sports,Andrews-Edwards,386.09
+144,sports_region_144,sports,"Jones, Mueller and Williams",364.65
+145,fashion_popular_145,fashion,"Shaw, Morton and Evans",489.17
+146,home_then_146,home,"Underwood, Noble and Foster",264.36
+147,sports_police_147,sports,"Fritz, Fowler and Wong",56.67
+148,fashion_decide_148,fashion,Garza-Jennings,246.15
+149,beauty_teach_149,beauty,Reyes-Hawkins,82.84
+150,sports_final_150,sports,Jenkins Group,447.11
+151,sports_bit_151,sports,Robinson LLC,36.74
+152,fashion_appear_152,fashion,Castillo-Adams,257.73
+153,beauty_early_153,beauty,Gill Group,427.42
+154,fashion_cover_154,fashion,Mclaughlin PLC,46.68
+155,beauty_relationship_155,beauty,"Larson, Aguilar and Barr",167.11
+156,home_popular_156,home,Roman-Jones,485.37
+157,electronics_test_157,electronics,Martin-Jordan,258.4
+158,sports_recent_158,sports,Johnson Group,325.23
+159,beauty_approach_159,beauty,"Murray, Strong and Richard",410.38
+160,electronics_born_160,electronics,Jenkins and Sons,234.96
+161,sports_recent_161,sports,"Hopkins, Mccoy and Guerrero",229.57
+162,beauty_event_162,beauty,Atkinson PLC,229.06
+163,electronics_yet_163,electronics,Young Ltd,490.53
+164,electronics_science_164,electronics,"Duncan, Larson and Dyer",60.3
+165,beauty_state_165,beauty,"West, Thomas and Rodriguez",27.56
+166,sports_light_166,sports,Simon PLC,10.08
+167,electronics_most_167,electronics,"Matthews, Roberts and Stanley",397.97
+168,sports_allow_168,sports,Waller Group,322.39
+169,sports_wall_169,sports,Torres-Taylor,285.54
+170,beauty_son_170,beauty,Hayes LLC,475.67
+171,home_nearly_171,home,"Mclaughlin, Hall and Mcgrath",414.4
+172,fashion_movement_172,fashion,Kim-Smith,423.72
+173,home_consider_173,home,Cain LLC,284.47
+174,sports_now_174,sports,Barnes LLC,303.98
+175,home_material_175,home,"Davis, Kirby and Wilkinson",360.8
+176,electronics_husband_176,electronics,"Miller, Larson and Davis",57.74
+177,fashion_raise_177,fashion,"Miller, Moore and Macdonald",11.08
+178,home_represent_178,home,"Nelson, Martin and Santiago",416.64
+179,home_opportunity_179,home,"Hernandez, Barber and Myers",278.37
+180,home_yes_180,home,"Conrad, Woods and Reid",354.03
+181,electronics_example_181,electronics,Chapman and Sons,449.47
+182,beauty_sell_182,beauty,Green Inc,78.82
+183,beauty_street_183,beauty,"Henderson, Gomez and Williams",62.41
+184,sports_we_184,sports,"May, Thompson and Mitchell",106.0
+185,electronics_wall_185,electronics,"Tran, Walker and Sharp",465.81
+186,beauty_health_186,beauty,Maxwell Group,115.64
+187,fashion_partner_187,fashion,"Santiago, Sanders and Carter",361.23
+188,electronics_answer_188,electronics,"Howe, Miles and Campbell",381.0
+189,electronics_poor_189,electronics,Reyes-Wright,464.05
+190,sports_evidence_190,sports,"Patterson, Baker and Hunt",70.38
+191,beauty_civil_191,beauty,Wallace and Sons,234.12
+192,sports_option_192,sports,Garcia-Thomas,478.53
+193,fashion_worker_193,fashion,Carpenter-Sanchez,482.29
+194,electronics_professor_194,electronics,Hill-Payne,269.88
+195,electronics_a_195,electronics,"Ponce, Choi and Osborne",281.08
+196,beauty_exactly_196,beauty,"Ross, Horton and Perez",421.02
+197,beauty_analysis_197,beauty,Taylor-Green,462.94
+198,fashion_media_198,fashion,Ewing PLC,348.99
+199,fashion_light_199,fashion,"Johnston, Coleman and Hanson",367.94
+200,fashion_at_200,fashion,Evans and Sons,60.74
+201,sports_themselves_201,sports,Willis Ltd,307.02
+202,home_energy_202,home,Guerrero-Benitez,257.01
+203,beauty_push_203,beauty,Lutz and Sons,215.15
+204,sports_send_204,sports,Rodriguez-Lewis,458.8
+205,fashion_serve_205,fashion,Kline-Peterson,144.06
+206,home_energy_206,home,Hull LLC,485.54
+207,beauty_only_207,beauty,"Davis, Cook and Greer",404.35
+208,fashion_age_208,fashion,Ward LLC,212.25
+209,sports_social_209,sports,Simpson-Baker,156.47
+210,sports_practice_210,sports,Patterson Ltd,431.75
+211,sports_almost_211,sports,Terry LLC,319.97
+212,fashion_ahead_212,fashion,"Butler, Bruce and Harrison",112.76
+213,home_sit_213,home,Mosley-Velazquez,346.44
+214,fashion_attention_214,fashion,"Martinez, Green and Medina",490.85
+215,fashion_some_215,fashion,"Mccoy, Payne and Huber",256.91
+216,home_shoulder_216,home,Cline Group,358.07
+217,home_these_217,home,"Thomas, Nelson and Ramos",285.52
+218,sports_job_218,sports,"Abbott, Garcia and Perez",289.61
+219,beauty_general_219,beauty,"Lopez, Foster and Bennett",340.38
+220,sports_evidence_220,sports,"Henderson, Alvarado and Williamson",150.1
+221,beauty_whole_221,beauty,Hale PLC,406.07
+222,sports_individual_222,sports,"Montgomery, Alexander and Conrad",62.17
+223,beauty_I_223,beauty,"Edwards, Stafford and Davis",81.21
+224,electronics_grow_224,electronics,"Green, Edwards and Keller",107.95
+225,fashion_bring_225,fashion,Austin Ltd,491.93
+226,home_place_226,home,"White, Kirk and Norman",81.75
+227,electronics_herself_227,electronics,Terry Group,348.39
+228,home_visit_228,home,"Williams, Wilson and Wells",109.96
+229,sports_knowledge_229,sports,"Chandler, Perez and Carlson",25.83
+230,beauty_soldier_230,beauty,"Aguirre, Clark and Edwards",60.22
+231,sports_item_231,sports,"Holland, Garcia and Riley",433.77
+232,sports_generation_232,sports,Greene-Gray,200.55
+233,sports_account_233,sports,Johnson Ltd,394.31
+234,home_rather_234,home,"Turner, Taylor and Moreno",349.54
+235,electronics_partner_235,electronics,White-Carter,463.98
+236,beauty_however_236,beauty,Fleming-Hill,214.12
+237,home_weight_237,home,"Hensley, Austin and Reynolds",483.26
+238,electronics_item_238,electronics,Murphy Group,16.35
+239,home_everybody_239,home,Smith LLC,109.51
+240,beauty_forward_240,beauty,Grimes-Burns,416.69
+241,home_level_241,home,Medina-Johnson,380.0
+242,sports_little_242,sports,Tate-Oconnell,371.84
+243,fashion_dark_243,fashion,"Trujillo, Johnson and Anderson",390.31
+244,fashion_tough_244,fashion,Scott-Sullivan,154.15
+245,fashion_I_245,fashion,Dickerson and Sons,491.89
+246,electronics_speech_246,electronics,Rogers-Roberts,101.62
+247,fashion_boy_247,fashion,Chen-Munoz,370.19
+248,electronics_hand_248,electronics,Schaefer Inc,194.83
+249,beauty_run_249,beauty,"Coleman, Foley and Wilson",146.77
+250,home_civil_250,home,White-Gill,73.73
+251,sports_live_251,sports,Brandt-Mendoza,424.55
+252,electronics_realize_252,electronics,Collins-Taylor,171.98
+253,fashion_four_253,fashion,"Jones, Johnson and Miller",29.57
+254,home_fast_254,home,"Lucero, Davis and Bartlett",302.47
+255,sports_together_255,sports,"Ochoa, King and Robles",423.14
+256,home_purpose_256,home,Holder-Smith,250.37
+257,sports_west_257,sports,"Smith, Wells and Black",279.58
+258,electronics_individual_258,electronics,Dawson-Frey,394.18
+259,home_care_259,home,Baxter and Sons,267.44
+260,fashion_participant_260,fashion,"Khan, Howard and Galvan",265.1
+261,sports_watch_261,sports,Galvan LLC,88.09
+262,sports_like_262,sports,Gamble Group,273.15
+263,electronics_structure_263,electronics,Farrell-Little,181.21
+264,fashion_large_264,fashion,Thomas Inc,335.03
+265,home_wide_265,home,Brown PLC,186.79
+266,fashion_enter_266,fashion,Moss Group,475.65
+267,sports_guess_267,sports,Jordan Ltd,269.94
+268,sports_per_268,sports,"Cruz, Goodwin and Williams",413.61
+269,electronics_once_269,electronics,Beltran-Reid,66.21
+270,home_home_270,home,Gould-Thompson,228.38
+271,sports_care_271,sports,Powers Ltd,460.12
+272,fashion_society_272,fashion,Gordon LLC,479.86
+273,home_high_273,home,Williams-Lowe,196.87
+274,electronics_laugh_274,electronics,Torres-Richardson,199.08
+275,sports_reach_275,sports,Morgan-Thomas,364.75
+276,electronics_debate_276,electronics,Rodriguez and Sons,456.55
+277,home_class_277,home,"Rollins, Mitchell and Medina",262.01
+278,sports_southern_278,sports,"Simon, Henry and Bentley",228.32
+279,electronics_similar_279,electronics,Hayes Group,155.25
+280,fashion_south_280,fashion,Sanchez LLC,166.95
+281,electronics_quite_281,electronics,"Gregory, Jackson and Jackson",474.62
+282,fashion_dark_282,fashion,"Ryan, Cohen and Weiss",486.1
+283,sports_water_283,sports,Gomez-Smith,271.27
+284,electronics_occur_284,electronics,Solis Inc,113.28
+285,fashion_policy_285,fashion,Rivers-Serrano,433.83
+286,beauty_especially_286,beauty,Espinoza-Lee,419.48
+287,fashion_imagine_287,fashion,"Gamble, Werner and Nguyen",273.5
+288,beauty_offer_288,beauty,"Gallegos, Adams and English",326.81
+289,electronics_give_289,electronics,Ibarra Inc,375.98
+290,fashion_also_290,fashion,"French, Yang and Robertson",21.64
+291,home_senior_291,home,Alexander-Wagner,28.56
+292,electronics_my_292,electronics,Kirby LLC,36.59
+293,home_consider_293,home,King-Rangel,283.46
+294,sports_here_294,sports,Green-Brown,412.59
+295,home_night_295,home,Weiss LLC,209.74
+296,beauty_rise_296,beauty,Alvarez PLC,318.81
+297,beauty_director_297,beauty,Bush-Tran,165.04
+298,beauty_administration_298,beauty,"Parks, Campos and Mcbride",339.92
+299,sports_relationship_299,sports,Allen-Larson,12.89
+300,sports_choice_300,sports,"Bryant, Shaw and Guerrero",40.99
+301,sports_two_301,sports,"Moss, Lara and Bradley",32.3
+302,electronics_large_302,electronics,"Rose, Frank and Dyer",185.27
+303,sports_south_303,sports,"George, Torres and Galloway",62.01
+304,home_medical_304,home,"Warner, Monroe and Garcia",307.22
+305,home_those_305,home,Becker-King,384.98
+306,beauty_early_306,beauty,Patrick Ltd,196.89
+307,electronics_piece_307,electronics,"Adkins, James and King",242.25
+308,sports_executive_308,sports,Conway PLC,117.73
+309,beauty_range_309,beauty,Vargas and Sons,400.42
+310,sports_near_310,sports,Allen Inc,154.54
+311,fashion_city_311,fashion,Galloway Ltd,156.05
+312,home_often_312,home,Johnson-Mora,479.12
+313,electronics_close_313,electronics,"Clark, Jackson and Camacho",281.23
+314,sports_window_314,sports,Joseph PLC,79.27
+315,electronics_window_315,electronics,Jackson Inc,12.46
+316,sports_another_316,sports,Smith and Sons,203.1
+317,sports_continue_317,sports,Smith Ltd,474.02
+318,home_nearly_318,home,Murray-Gray,112.93
+319,home_answer_319,home,Romero Ltd,113.75
+320,sports_picture_320,sports,"Parrish, Gillespie and Rhodes",79.8
+321,fashion_senior_321,fashion,Martinez-Kelley,118.19
+322,home_television_322,home,Lopez-Reyes,105.22
+323,fashion_better_323,fashion,Brown-Ramsey,338.78
+324,sports_water_324,sports,"Roberts, Flores and Sanchez",427.6
+325,sports_yet_325,sports,Lawrence Inc,236.02
+326,sports_stop_326,sports,Hill-Logan,45.84
+327,electronics_space_327,electronics,"May, Lee and Parker",132.84
+328,fashion_trial_328,fashion,"Stewart, Rhodes and Davis",365.54
+329,beauty_about_329,beauty,Quinn Inc,476.25
+330,home_lot_330,home,Moon-Smith,72.83
+331,fashion_technology_331,fashion,Harding-Cisneros,59.02
+332,sports_per_332,sports,Kim-Jones,44.21
+333,fashion_again_333,fashion,"Williams, Reynolds and Prince",165.72
+334,beauty_in_334,beauty,Adams-Jones,170.89
+335,home_west_335,home,"Long, Watson and Dillon",349.79
+336,fashion_section_336,fashion,Padilla and Sons,287.12
+337,home_father_337,home,Morton PLC,405.77
+338,beauty_game_338,beauty,Ross PLC,92.63
+339,home_exist_339,home,"Harrison, Mills and Smith",130.63
+340,fashion_spring_340,fashion,"Wolf, Jordan and Kelley",358.98
+341,beauty_financial_341,beauty,"Taylor, Ferguson and Bradley",145.57
+342,home_pretty_342,home,Moore-Lawson,75.81
+343,home_still_343,home,Rice PLC,440.16
+344,beauty_lead_344,beauty,"Peters, Hurst and Knight",228.23
+345,home_marriage_345,home,"Cooley, Guerrero and Washington",248.62
+346,electronics_possible_346,electronics,Diaz LLC,96.13
+347,sports_suggest_347,sports,"Patterson, Cox and Anthony",50.17
+348,home_over_348,home,Mosley-Johnson,430.77
+349,fashion_phone_349,fashion,Martinez Inc,446.74
+350,fashion_cause_350,fashion,Ibarra-Gallagher,138.98
+351,electronics_her_351,electronics,Sweeney-Welch,366.44
+352,electronics_participant_352,electronics,"Guerra, Lopez and Smith",426.3
+353,electronics_bar_353,electronics,"Bond, Juarez and Baird",408.19
+354,sports_owner_354,sports,Michael-Everett,208.52
+355,sports_step_355,sports,Ward-Dixon,114.25
+356,electronics_buy_356,electronics,Tucker-Carter,280.28
+357,sports_believe_357,sports,"Adkins, Freeman and Cruz",448.05
+358,sports_crime_358,sports,Davis Ltd,241.33
+359,fashion_subject_359,fashion,"Arnold, Ramirez and Franklin",189.25
+360,fashion_person_360,fashion,Case-Graham,446.8
+361,sports_cost_361,sports,Thomas Group,369.28
+362,home_good_362,home,"Matthews, Cole and Shepherd",75.6
+363,sports_upon_363,sports,Le-Richardson,260.1
+364,beauty_whom_364,beauty,Garcia PLC,188.29
+365,electronics_half_365,electronics,"Carter, Tucker and Conley",334.71
+366,sports_from_366,sports,Chan-Martinez,345.24
+367,sports_through_367,sports,"Thomas, Richard and Richardson",78.78
+368,fashion_then_368,fashion,Page Inc,97.78
+369,sports_writer_369,sports,"Williams, Chen and Robinson",333.11
+370,fashion_sea_370,fashion,Ortiz-Sampson,370.6
+371,beauty_machine_371,beauty,Lewis and Sons,470.2
+372,electronics_family_372,electronics,Braun-Gordon,117.22
+373,beauty_wide_373,beauty,"Carr, Clay and Mcclure",123.56
+374,home_far_374,home,Brown Group,191.02
+375,electronics_nature_375,electronics,"Dougherty, Montoya and White",337.61
+376,sports_risk_376,sports,Love-Allen,454.79
+377,home_century_377,home,Jones-David,200.17
+378,beauty_occur_378,beauty,Smith-Jones,441.96
+379,electronics_stop_379,electronics,Hahn-May,490.49
+380,home_some_380,home,Davis PLC,60.58
+381,sports_hot_381,sports,Bishop Group,320.45
+382,home_various_382,home,Zavala Ltd,419.09
+383,home_before_383,home,Lopez-Miller,293.53
+384,sports_up_384,sports,Manning and Sons,95.19
+385,beauty_your_385,beauty,Brown-Hudson,189.0
+386,electronics_decision_386,electronics,Johnson Inc,263.16
+387,beauty_take_387,beauty,Wheeler-Becker,486.61
+388,fashion_above_388,fashion,Scott-Haynes,263.02
+389,home_ready_389,home,Wiley PLC,410.45
+390,home_stock_390,home,Hoffman-Murphy,248.56
+391,beauty_finally_391,beauty,Cochran and Sons,444.71
+392,electronics_subject_392,electronics,"Boyd, Gutierrez and Peters",255.9
+393,fashion_different_393,fashion,Cooper-Larson,225.55
+394,fashion_family_394,fashion,Miranda-Gutierrez,47.77
+395,home_significant_395,home,Chung Ltd,113.64
+396,fashion_myself_396,fashion,Madden and Sons,87.11
+397,sports_support_397,sports,Shepherd-Miller,361.48
+398,electronics_week_398,electronics,"Ayala, Johnson and Cook",333.94
+399,beauty_class_399,beauty,Hampton-Beck,407.47
+400,electronics_interesting_400,electronics,Cohen Inc,245.94
+401,beauty_management_401,beauty,Lewis-Keith,244.72
+402,sports_street_402,sports,"Ward, Scott and Gallagher",89.01
+403,beauty_than_403,beauty,Rogers and Sons,21.0
+404,electronics_kitchen_404,electronics,"Brown, Atkins and Werner",72.66
+405,sports_learn_405,sports,Mcgee Group,88.95
+406,sports_daughter_406,sports,"Kelley, Fritz and Davies",29.2
+407,sports_vote_407,sports,Galvan-Gordon,81.96
+408,fashion_officer_408,fashion,Ponce-Stewart,136.55
+409,fashion_drive_409,fashion,Morse-Salinas,263.15
+410,beauty_professor_410,beauty,Sullivan-Taylor,303.69
+411,sports_anyone_411,sports,Cook-Griffin,322.44
+412,home_life_412,home,Bush-Long,474.15
+413,fashion_list_413,fashion,"Rogers, Miller and Woodward",230.11
+414,beauty_collection_414,beauty,Cunningham Ltd,434.98
+415,fashion_thank_415,fashion,Wheeler PLC,117.49
+416,beauty_write_416,beauty,Barrera-Nguyen,304.41
+417,sports_and_417,sports,Fuller-Collins,412.02
+418,fashion_ahead_418,fashion,"Branch, Garcia and Hall",315.37
+419,sports_because_419,sports,Ford PLC,139.62
+420,home_yeah_420,home,Davis-Andersen,461.95
+421,sports_after_421,sports,Murphy LLC,299.39
+422,fashion_sea_422,fashion,Fleming-Brown,195.32
+423,fashion_scientist_423,fashion,Jackson Inc,63.2
+424,fashion_into_424,fashion,"Oliver, Calhoun and Edwards",266.13
+425,sports_wide_425,sports,Hale-Miller,345.34
+426,fashion_cost_426,fashion,Orozco Ltd,306.7
+427,fashion_central_427,fashion,Kim LLC,243.18
+428,sports_still_428,sports,"Howard, Hayden and Smith",303.91
+429,sports_trade_429,sports,Malone-Lyons,256.63
+430,electronics_apply_430,electronics,Flores LLC,55.66
+431,fashion_difficult_431,fashion,"Arias, Knox and Reed",451.97
+432,sports_success_432,sports,"Parks, Chapman and Alexander",415.49
+433,beauty_voice_433,beauty,"Morgan, Kim and Williams",265.8
+434,home_they_434,home,Garcia-Ramos,438.66
+435,sports_cut_435,sports,Ford PLC,220.19
+436,beauty_appear_436,beauty,Erickson-Lawrence,396.88
+437,beauty_history_437,beauty,"Johnson, Hall and Potter",181.75
+438,sports_attorney_438,sports,Smith Group,57.88
+439,fashion_field_439,fashion,"Howell, Booker and Mejia",134.71
+440,fashion_actually_440,fashion,Vaughn PLC,455.94
+441,electronics_by_441,electronics,Ramirez and Sons,148.8
+442,sports_writer_442,sports,Johns Group,210.24
+443,fashion_answer_443,fashion,"Carr, Compton and Mitchell",12.68
+444,electronics_away_444,electronics,"Evans, Austin and Davis",293.21
+445,electronics_do_445,electronics,"Rogers, Gilbert and Mcclain",264.68
+446,beauty_offer_446,beauty,Reed-Brady,330.73
+447,home_where_447,home,Parks-Peterson,210.33
+448,electronics_answer_448,electronics,Hughes-Johnson,85.84
+449,sports_involve_449,sports,Hudson-Lane,134.28
+450,sports_quickly_450,sports,Sanders Group,217.55
+451,home_yes_451,home,"Brown, Payne and Love",309.82
+452,beauty_me_452,beauty,Williams-Dominguez,379.94
+453,beauty_effort_453,beauty,Mason-Benson,280.53
+454,sports_car_454,sports,"Preston, Robinson and Lee",246.41
+455,home_thus_455,home,Parker-Hale,283.96
+456,beauty_house_456,beauty,Smith Group,134.35
+457,home_military_457,home,Bennett-Charles,293.05
+458,beauty_close_458,beauty,Murphy-Robinson,370.53
+459,electronics_property_459,electronics,Poole-Jones,376.43
+460,beauty_difference_460,beauty,Edwards-Anderson,393.72
+461,fashion_include_461,fashion,Mitchell Group,59.14
+462,sports_note_462,sports,White-Brown,206.27
+463,home_culture_463,home,"Valentine, Park and Hernandez",402.42
+464,sports_strategy_464,sports,Parker Inc,351.56
+465,electronics_available_465,electronics,Mclaughlin Inc,88.76
+466,electronics_owner_466,electronics,Day Group,404.14
+467,fashion_those_467,fashion,"Williams, Sanchez and Walsh",241.12
+468,sports_now_468,sports,"Mcintyre, Dixon and Sanchez",223.33
+469,electronics_civil_469,electronics,Davis Group,138.92
+470,home_life_470,home,Norton PLC,49.22
+471,electronics_within_471,electronics,Campbell Ltd,365.0
+472,beauty_good_472,beauty,Cook-Walter,310.84
+473,sports_order_473,sports,"Tyler, Daniels and Morris",150.37
+474,sports_others_474,sports,Miller PLC,38.16
+475,fashion_since_475,fashion,"Wise, Collins and Foster",323.74
+476,beauty_during_476,beauty,Barnes and Sons,15.25
+477,sports_subject_477,sports,Dyer and Sons,150.14
+478,electronics_lot_478,electronics,Gomez-Lopez,394.14
+479,sports_especially_479,sports,Lucero-Wu,262.75
+480,fashion_run_480,fashion,"Martinez, Solomon and Wilson",311.44
+481,electronics_suddenly_481,electronics,Wilkinson-Perez,186.27
+482,electronics_society_482,electronics,"Smith, Lopez and Graves",488.07
+483,electronics_concern_483,electronics,Holland PLC,498.44
+484,beauty_share_484,beauty,"Jackson, Gomez and Lozano",183.03
+485,beauty_stock_485,beauty,Boyd Group,208.67
+486,fashion_several_486,fashion,Parks PLC,263.69
+487,electronics_between_487,electronics,Rodriguez-Rodriguez,460.4
+488,sports_leave_488,sports,Nichols LLC,149.4
+489,sports_oil_489,sports,"Miller, Chapman and Edwards",458.35
+490,home_so_490,home,Vaughn-Ruiz,180.26
+491,home_score_491,home,"Davis, Hawkins and Williams",120.88
+492,fashion_apply_492,fashion,Stark-Mendoza,232.83
+493,beauty_southern_493,beauty,"Munoz, Robinson and Kelley",291.7
+494,home_how_494,home,"Bender, Romero and Perkins",95.77
+495,sports_way_495,sports,Lara LLC,62.17
+496,electronics_glass_496,electronics,Cline-Sandoval,256.55
+497,home_my_497,home,Jackson Group,474.04
+498,sports_commercial_498,sports,Brown PLC,478.79
+499,sports_different_499,sports,"Phillips, Anderson and House",408.44
+500,sports_drop_500,sports,Bates and Sons,132.57
